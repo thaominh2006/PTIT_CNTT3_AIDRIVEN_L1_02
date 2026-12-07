@@ -1,0 +1,11 @@
+Các lệnh đã thực hiện:
+- node tao_repo.js
+- git status --short
+- git diff
+- npm test (ban đầu 2/4)
+- git restore src/tasks.js test/filters.test.js
+- git add src/app.js
+- git commit -m "In thời điểm cập nhật"
+- git log --oneline
+- git status --short
+- npm test (4/4)
